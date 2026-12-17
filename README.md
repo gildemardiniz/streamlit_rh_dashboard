@@ -1,71 +1,20 @@
-# 📊 People Analytics Dashboard
+# People Analytics Dashboard
 
-Dashboard interativo desenvolvido em **Python** com **Streamlit**, voltado para análise de dados de Recursos Humanos (RH). O projeto explora indicadores de desempenho, turnover, absenteísmo e distribuição de colaboradores por departamento e cargo.
+Painel interativo em Python e Streamlit para explorar indicadores de RH por departamento e cargo. É um projeto demonstrativo de portfólio.
 
----
+## O que o painel mostra
 
-## 🚀 Demonstração
+- Colaboradores ativos, turnover, absenteísmo, desempenho e satisfação.
+- Distribuição de colaboradores por departamento e cargo.
+- Filtros por departamento e gráficos interativos em Plotly.
 
-Dashboard interativo com filtros por departamento e visualizações dinâmicas.
-
----
-
-## 🧠 Objetivo do Projeto
-
-Este projeto tem como objetivo simular um ambiente de **People Analytics**, permitindo a análise de indicadores estratégicos de RH para apoio na tomada de decisão.
-
----
-
-## 📌 Principais Métricas
-
-- 👥 Total de colaboradores ativos  
-- 🔁 Taxa de turnover  
-- 📉 Absenteísmo médio  
-- 📊 Desempenho médio  
-- 😊 Satisfação média  
-- 🧑‍💼 Distribuição por cargo  
-- 🏢 Distribuição por departamento  
-
----
-
-## 📊 Visualizações
-
-O dashboard contém gráficos interativos criados com **Plotly**:
-
-- Pizza: colaboradores por departamento  
-- Barras: desligamentos por departamento  
-- Barras horizontais: cargos mais comuns  
-- Barras: desempenho por departamento  
-- Barras: satisfação por departamento  
-
----
-
-## 🛠️ Tecnologias Utilizadas
-
-- Python
-- Streamlit  
-- Pandas  
-- Plotly  
-- NumPy  
-
----
-
-## ⚙️ Como Executar o Projeto
-
-### 1. Clone o repositório
+## Como executar
 
 ```bash
-git clone https://github.com/gildemardiniz/streamlit_rh_dashboard.git 
-```
-### 2. Acesse a pasta
-```bash
+git clone https://github.com/gildemardiniz/streamlit_rh_dashboard.git
 cd streamlit_rh_dashboard
+python -m pip install -r requirements.txt
+streamlit run app.py
 ```
-### 3. Instale as dependências
-```bash
-pip install -r requirements.txt
-```
-### 4. Execute o app
-```bash
-streamlit run streamlit_rh_dashboard.py
-```
+
+Além de Streamlit e Plotly, o projeto usa Pandas e NumPy.
