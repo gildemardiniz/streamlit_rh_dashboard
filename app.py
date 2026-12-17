@@ -1,9 +1,12 @@
+from pathlib import Path
+
 import streamlit as st
 import pandas as pd
 import plotly.express as px
 from numpy.ma.extras import average
 
-path_data_base = r'D:\Programacao\Analise de dados\Analise RH Portifolio\base\base_rh.csv'
+ROOT_DIR = Path(__file__).resolve().parent
+path_data_base = ROOT_DIR / 'base' / 'base_rh.csv'
 
 st.set_page_config(
     layout="wide",
@@ -17,7 +20,7 @@ df = pd.read_csv(path_data_base,encoding='latin1')
 df["Admissao"] = pd.to_datetime(df["Admissao"])
 
 #SideBar
-st.sidebar.image('assets/logo_topo.png')
+st.sidebar.image(str(ROOT_DIR / 'assets' / 'logo_topo.png'))
 
 Select_box_departamento = st.sidebar.selectbox(
     label='Departamento',
